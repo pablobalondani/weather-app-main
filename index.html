@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>weather-app-main</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="nav">
+        <img src="./assets/logo.svg" alt="" />
+        <div class="navbar">
+          <a href="#"
+            ><img for="list" src="./assets/icon-units.svg" alt=""
+          /></a>
+          <div class="sel">
+            <select class="selecto" name="list" id="list">
+              <option value="Units">Units</option>
+              <option value="°C">°C</option>
+              <option value="°F">°F</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="sec">
+        <h1>How's the sky looking today?</h1>
+        <div class="des">
+          <div class="sea">
+            <div class="ses">
+              <img class="se" for="sea" src="./assets/icon-search.svg" alt="" />
+              <input
+                for="sea"
+                type="Search"
+                id="seaInput"
+                placeholder="Search your city"
+              />
+            </div>
+            <button id="sea" type="search">Search</button>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="container">
+          <div class="parent">
+            <!-- text -->
+            <div class="text">
+              <div>
+                <h1>Goma, Drcongo</h1>
+                <p>Tuesday, Feb12,2026</p>
+              </div>
+              <div>
+                <h1>68°</h1>
+              </div>
+            </div>
+            <!-- parents -->
+            <div class="parents">
+              <div class="pax">
+                <p><strong>Feels</strong></p>
+                <h3>18°</h3>
+              </div>
+              <div class="pax">
+                <p><strong>Humidity</strong></p>
+                <h3>46%</h3>
+              </div>
+              <div class="pax">
+                <p><strong>Wind</strong></p>
+                <p>14 Km/h</p>
+              </div>
+              <div class="pax">
+                <p><strong>Precipitation</strong></p>
+                <h3>0 mm</h3>
+              </div>
+            </div>
+          </div>
+          <div class="list">
+            <!-- list -->
+            <div class="fore">
+              <h4>Hourly forecast</h4>
+              <select name="" id="">
+                <option value="week">Monday</option>
+                <option value="week">Tuesday</option>
+                <option value="week">Wednesday</option>
+                <option value="week">Thursdays</option>
+                <option value="week">Friday</option>
+                <option value="week">Saturday</option>
+                <option value="week">Sunday</option>
+              </select>
+            </div>
+            <div class="time">
+              <div class="hour">
+                <div class="icon">
+                  <img src="./assets/icon-overcast.webp" width="40" />
+                  <h3>3PM</h3>
+                </div>
+                <p>68°</p>
+              </div>
+              <div class="hour">
+                <div class="icon">
+                  <img src="./assets/icon-partly-cloudy.webp" width="40" />
+                  <h3>4PM</h3>
+                </div>
+                <p>68°</p>
+              </div>
+              <div class="hour">
+                <div class="icon">
+                  <img src="./assets/icon-sunny.webp" width="40" />
+                  <h3>5PM</h3>
+                </div>
+                <p>68°</p>
+              </div>
+              <div class="hour">
+                <div class="icon">
+                  <img src="./assets/icon-overcast.webp" width="40" />
+                  <h3>6PM</h3>
+                </div>
+                <p>66°</p>
+              </div>
+              <div class="hour">
+                <div class="icon">
+                  <img src="./assets/icon-snow.webp" width="40" />
+                  <h3>7PM</h3>
+                </div>
+                <p>66°</p>
+              </div>
+              <div class="hour">
+                <div class="icon">
+                  <img src="./assets/icon-fog.webp" width="40" />
+                  <h3>8PM</h3>
+                </div>
+                <p>64°</p>
+              </div>
+              <div class="hour">
+                <div class="icon">
+                  <img src="./assets/icon-snow.webp" width="40" />
+                  <h3>9PM</h3>
+                </div>
+                <p>63°</p>
+              </div>
+              <div class="hour">
+                <div class="icon">
+                  <img src="./assets/icon-overcast.webp" width="40" />
+                  <h3>10PM</h3>
+                </div>
+                <p>63°</p>
+              </div>
+            </div>
+          </div>
+          <div class="daily">
+            <!-- daily -->
+            <h2>Daily forecast</h2>
+            <div class="dail">
+              <p>
+                Tue <br /><img src="./assets/icon-rain.webp" width="50" /><br />
+              </p>
+              <div class="pourcent">
+                <p>20°</p>
+                <p>14°</p>
+              </div>
+            </div>
+            <div class="dail">
+              <p>
+                Wed <br /><img
+                  src="./assets/icon-drizzle.webp"
+                  width="50"
+                /><br />
+              </p>
+            </div>
+            <div class="dail">
+              <p>
+                Thu <br /><img
+                  src="./assets/icon-sunny.webp"
+                  width="50"
+                /><br />
+              </p>
+            </div>
+            <div class="dail">
+              <p>
+                Fri <br /><img
+                  src="./assets/icon-partly-cloudy.webp"
+                  width="50"
+                /><br />
+              </p>
+            </div>
+            <div class="dail">
+              <p>
+                Sat <br /><img
+                  src="./assets/icon-storm.webp"
+                  width="50"
+                /><br />
+              </p>
+            </div>
+            <div class="dail">
+              <p>
+                Sun <br /><img src="./assets/icon-snow.webp" width="50" /><br />
+              </p>
+            </div>
+            <div class="dail">
+              <p>
+                Mon <br /><img src="./assets/icon-fog.webp" width="50" /><br />
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="app.js" defer></script>
+  </body>
+</html>
